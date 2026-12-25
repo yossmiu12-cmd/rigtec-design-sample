@@ -1,0 +1,58 @@
+/* 新デザイン（オレンジ×アクアブルー）の差分。フォント・文字サイズは現行のまま */
+body{color:#50636F}
+a{color:#162B38}a:hover{color:#B34700}
+:focus-visible,[data-dark] :focus-visible{outline:3px solid #0A7396;outline-offset:3px}
+.nd-off,.rt-hd__orange,.rt-hd__green{display:none!important}
+/* ボタン */
+.nd-btn{transition:background-color .2s ease,border-color .2s ease!important}
+.nd-btn:hover,.nd-btn:active{transform:none!important}
+.nd-btn--main:hover{background:#DB4900!important;color:#fff!important;border-color:#DB4900!important}
+.nd-btn--sub:hover{background:#E7F8FC!important;color:#162B38!important;border-color:#0A7396!important}
+/* リンク・メニュー */
+.h-0cfdcf6:hover,.h-93307ea:hover{color:#B34700!important;opacity:1!important}
+.h-cf8ce56:hover{background:#E7F8FC!important}
+.h-1e736f6:hover,.h-fc2701e:hover,.rt-about-link:hover{border-color:#0A7396!important;transform:none!important}
+.h-25b84c5:hover{transform:none!important}
+header nav.rt-wide>div:first-child>a,header .rt-drop-btn{box-shadow:inset 0 0 0 transparent}
+header nav.rt-wide>div:first-child>a:hover,header .rt-drop-btn:hover,header .rt-drop-btn[aria-expanded="true"]{color:#162B38!important;box-shadow:inset 0 -3px 0 #FF8A00}
+main article a:hover img{opacity:1}
+/* カード */
+.rt-col-grid>a{border:1px solid #DDE5E9!important;box-shadow:none;transition:border-color .2s ease!important}
+.rt-col-grid>a:hover{border-color:#0A7396!important;transform:none!important}
+.rt-col-grid>a>img{border-bottom:1px solid #DDE5E9}
+/* タブ */
+[role="tab"][aria-selected="true"]{background:#0A7396!important;color:#fff!important}
+/* 記事本文 */
+.rt-prose img,.rt-prose .rt-table,.rt-prose table,.rt-prose blockquote,.rt-prose .rt-box-points,.rt-prose .rt-related,.rt-prose .rt-promo,.rt-prose .rt-download,.rt-prose .rt-byline{border-radius:10px}
+.rt-prose tr:first-child th{background:#E7F8FC;color:#162B38}
+.rt-prose .rt-promo{background:#E7F8FC;color:#50636F}
+.rt-prose .rt-promo-title{color:#162B38}
+.rt-prose .rt-download{background:#fff;border:1px solid #42C5EF}
+.rt-prose .rt-faq-q{color:#B34700}.rt-prose .rt-faq-mark{color:#0A7396}
+.rt-prose .rt-related{background:#F6F8F9}
+.rt-prose a.rt-btn{border-radius:6px}.rt-prose a.rt-btn:hover{transform:none}
+.rt-prose a.rt-btn-orange{background:#FF5500}.rt-prose a.rt-btn-orange:hover{background:#DB4900}
+.rt-prose a.rt-btn-white{background:#fff;color:#162B38;border:1.5px solid #42C5EF}.rt-prose a.rt-btn-white:hover{background:#E7F8FC;border-color:#0A7396}
+/* 右下の予約ボタン */
+.rt-fcta__link{border-radius:10px;background:#FF5500;box-shadow:none}.rt-fcta__link:hover{background:#DB4900;color:#fff;transform:none}
+.rt-fcta__icon{border-radius:6px}.rt-fcta__close{border-radius:6px;box-shadow:none;border:1px solid #DDE5E9;color:#162B38}
+/* 絵：現行の飾り模様があった場所に置く */
+.rt-hd--a .rt-hd__blue,.rt-hd--b .rt-hd__blue{transform:none}
+.rt-hd--a .rt-hd__blue{width:clamp(220px,26vw,380px);right:max(24px,calc(50vw - 640px));top:auto;bottom:16px}
+.rt-hd--b .rt-hd__blue{display:none}
+.nd-band-art{width:clamp(240px,27vw,350px)!important;right:0!important;bottom:auto!important;top:50%;transform:translateY(-50%)}
+@media (max-width:959px){.nd-band-art,.rt-hd--a .rt-hd__blue{display:none!important}}
+@media (min-width:960px){[data-dark]:has(>.nd-band-art)>div:last-child{padding-right:clamp(270px,30vw,390px)}}
+@media (max-width:1159px){.rt-hd--a .rt-hd__blue{display:none!important}}
+/* TOPのHero：支給画像（1672×941）と同じ配置 */
+.nd-hero{background:#fff;overflow:hidden;padding:20px clamp(20px,4vw,40px) clamp(40px,5vw,64px);text-align:center}
+.nd-hero__art{position:relative;width:100%;max-width:clamp(760px,calc((100svh - 300px)*1.777),1240px);margin:0 auto;aspect-ratio:1672/941}
+.nd-hero__art>img,.nd-hero__copy{position:absolute;height:auto;max-width:none;margin:0}
+.nd-hero__copy{z-index:1;left:26.4%;top:34.2%;width:42.16%;line-height:0}.nd-hero__copy img{display:block;width:100%;height:auto}
+.nd-hero__tl{left:.96%;top:1.59%;width:42.22%}.nd-hero__tr{left:60.29%;top:3.19%;width:38.22%}
+.nd-hero__bl{left:.48%;top:51.86%;width:41.99%}.nd-hero__br{left:54.19%;top:49.73%;width:45.81%}
+.nd-hero .nd-hero__lead{margin:20px auto 0!important;max-width:44em!important;text-wrap:balance}
+.nd-hero__cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}
+@media (max-width:767px){.nd-hero__art{display:grid;grid-template-columns:1fr 1fr;gap:16px 8px;align-items:end;aspect-ratio:auto;max-width:560px}
+.nd-hero__art>img,.nd-hero__copy{position:static;width:100%}.nd-hero__copy{grid-column:1/-1}}
+.nd-hero__lead{word-break:auto-phrase}

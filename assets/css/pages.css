@@ -1,0 +1,8 @@
+/* 下層ページ共通：top.css に加えて使う画面幅の切り替えと動きの見た目（Studio.Drop 移行で追加） */
+
+/* 手順の横線：861px 以上で表示 */
+@media (max-width:860px){.rt-stepline{display:none!important}}
+
+/* スクロール時の表示アニメーション：画像枠は下から開く */
+html.rt-motion [data-rt-pend][data-rt-img]{transform:scale(1.03);clip-path:inset(0 0 100% 0 round 12px)}
+html.rt-motion [data-rt-anim][data-rt-img]:not([data-rt-pend]){clip-path:inset(0 0 0 0 round 12px)}
