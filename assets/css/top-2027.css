@@ -1,0 +1,36 @@
+/* TOP案C（2027年方針）で増やしたセクションだけの見た目。土台は top-b.css */
+.nc-agent{background:var(--nb-orange)!important}.nc-feature{background:#fff!important}.nc-use{background:var(--nb-aqua)!important}
+.nc-ph{display:inline-block}
+main .nb[class*="nc-"]>div{margin:0 auto;display:flex;flex-direction:column;gap:clamp(28px,4vw,40px)}
+.nc-head{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.nc-head h2{margin:0;color:#162B38;font-size:clamp(24px,3.2vw,38px);line-height:1.5;font-weight:700;letter-spacing:.03em}
+.nc-head p{margin:0;max-width:40em;text-wrap:pretty}
+.nb[class*="nc-"] h3{margin:0;color:#162B38;font-size:clamp(18px,1.8vw,21px);line-height:1.55;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+.nb[class*="nc-"] li p,.nb[class*="nc-"] article p{margin:0;font-size:15px;line-height:1.85;text-wrap:pretty}
+.nc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 28px;border:1.5px solid #FF5500;background:#FF5500;color:#fff;font-weight:700;font-size:15px;line-height:1.5;text-align:center;text-decoration:none;transition:background-color .25s ease,border-color .25s ease}
+.nc-btn.nd-btn--main:hover{background:#DB4900;border-color:#DB4900}
+.nc-btn.nd-btn--sub{background:#fff;color:#162B38;border-color:#42C5EF}.nc-btn.nd-btn--sub:hover{background:#EEF8FC}
+.nc-center{display:flex;justify-content:center}
+.nc-agent .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF5500' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%23FFFFFF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF5500'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF5500'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%23fff' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")}
+.nc-feature .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF8A00' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%2342C5EF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF8A00'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF8A00'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%2342C5EF' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")}.nc-feature .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170'%3E%3Cpath fill='%23ABE2FA' fill-opacity='.8' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")}
+/* データ → ナレッジベース → エージェント */
+.nc-flow{margin:0;padding:clamp(28px,4vw,48px) clamp(20px,3vw,40px);list-style:none;background:#fff;border-radius:var(--nb-r);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(40px,5vw,64px)}
+.nc-flow li{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.nc-flow li p{text-align:left}
+.nc-flow li+li:before{content:"";position:absolute;left:calc(clamp(40px,5vw,64px)/-2 - 11px);top:42px;width:22px;height:26px;background:#FF5500;clip-path:polygon(0 0,100% 50%,0 100%)}
+.nc-flow .nc-pico{width:92px;height:auto}
+.nc-step{font-family:Montserrat,sans-serif;font-weight:800;font-size:14px;letter-spacing:.06em;color:#0A7396}
+.nc-loop{margin:0;text-align:center;color:#162B38;font-weight:700;text-wrap:balance}
+.nc-axis,.nc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.nc-axis article{background:#fff;padding:clamp(26px,3.4vw,40px);display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.nc-axis .nc-btn{margin-top:auto}
+.nc-tag{align-self:flex-start;padding:2px 12px;border-radius:6px;background:#E7F8FC;color:#162B38;font-size:13px;font-weight:700}
+.nc-grid article>div{display:flex;flex-direction:column;gap:10px;min-width:0}
+.nc-feature article{background:#EEF8FC;padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:clamp(64px,7vw,88px) minmax(0,1fr);gap:clamp(16px,2vw,28px);align-items:start}
+.nc-feature .nc-pico{width:100%;height:auto}.nc-feature .nc-tag{background:#fff}
+.nc-use article{background:#fff;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:20px}
+.nc-scene{display:block;width:100%;height:clamp(150px,17vw,220px);object-fit:contain}
+.nc-note{margin:0 auto;max-width:56em;font-size:14px;line-height:1.8;color:#33464F}
+.nb-service article:nth-of-type(1)>div:nth-child(2)>div:first-child{background:#F3FAFC!important}
+@media (max-width:767px){.nc-flow{grid-template-columns:minmax(0,1fr);gap:56px}.nc-flow li+li:before{left:calc(50% - 13px);top:-40px;width:26px;height:20px;clip-path:polygon(0 0,100% 0,50% 100%)}
+.nc-axis,.nc-grid{grid-template-columns:minmax(0,1fr)}}

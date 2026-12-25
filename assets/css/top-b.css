@@ -1,0 +1,100 @@
+/* TOP案B：全セクションを「中央の見出し → 白い角丸カード → 中央のボタン」にそろえる */
+:root{--nb-w:1080px;--nb-aqua:#ABE2FA;--nb-orange:#FFBC70;--nb-r:28px}
+main .nb{position:relative;overflow:visible!important;padding:clamp(56px,7vw,96px) clamp(20px,4vw,40px) clamp(96px,13vw,184px)!important;color:#33464F}
+main .nb:before,.nb-contact+*:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:clamp(36px,6.2vw,90px);background:inherit;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;pointer-events:none}
+main .nb:nth-of-type(odd):before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 20c150-26 330-14 520 20s420 44 610 8 260-34 310-24v66H0z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 20c150-26 330-14 520 20s420 44 610 8 260-34 310-24v66H0z'/%3E%3C/svg%3E")}
+.nd-hero{padding-bottom:clamp(80px,11vw,150px)!important}
+.nb-concept,.nb-works,.nb-column,.nb-contact{background:var(--nb-aqua)!important}.nb-service,.nb-download{background:var(--nb-orange)!important}.nb-consult,.nb-news{background:#fff!important}
+main .nb>div{max-width:var(--nb-w)!important}
+body>div>footer{position:relative}body>div>footer:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:clamp(36px,6.2vw,90px);background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 20c150-26 330-14 520 20s420 44 610 8 260-34 310-24v66H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 20c150-26 330-14 520 20s420 44 610 8 260-34 310-24v66H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+/* 見出し */
+.nb-en{align-self:center;display:flex;align-items:center;justify-content:center;width:min(100%,560px);height:clamp(112px,13vw,170px);margin:0 auto;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF8A00' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%23FFFFFF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF8A00'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF8A00'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%23fff' transform='rotate(-20 483 63)'/%3E%3C/svg%3E") center/contain no-repeat}
+.nb-en__t{display:flex;align-items:center;justify-content:center;width:72%;height:100%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170'%3E%3Cpath fill='%23fff' fill-opacity='.72' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(-5deg);font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(30px,4.2vw,54px);line-height:1.1;letter-spacing:.04em;color:#162B38;text-align:center;white-space:nowrap}
+.nb-consult .nb-en__t,.nb-news .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170'%3E%3Cpath fill='%23ABE2FA' fill-opacity='.8' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")}
+.nb-consult .nb-en__t{font-size:clamp(23px,3.2vw,40px)}
+.nb h2{text-align:center}
+/* カード */
+.nb article,.nb-download>div>div,.nb .rt-col-grid>*{border:0!important;border-radius:var(--nb-r)!important;box-shadow:none!important}
+.nb .nd-btn{border-radius:999px!important}
+/* Concept：見出しは中央、絵と本文を2列 */
+.nb-concept>div>div:first-child{display:grid!important;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px 56px!important;align-items:center}
+.nb-concept>div>div:first-child>div:first-child{display:contents!important}
+.nb-concept .nb-en,.nb-concept h2{grid-column:1/-1}.nb-concept h2{margin-bottom:24px!important}
+.nb-concept p{grid-column:2}
+.nb-concept>div>div:first-child>[role="img"]{grid-column:1;grid-row:3/span 3;max-width:none!important;width:100%;aspect-ratio:702/439!important;background:none!important;overflow:visible!important}
+.nb-concept article p,.nb-works article p{grid-column:auto}
+/* 見出しまわりを中央に */
+.nb-service>div>div:first-child{flex-direction:column!important;align-items:center!important;gap:16px!important}
+.nb-service>div>div:first-child>div,.nb-works #works>div:first-child,.nb-column>div>div:first-child{flex:none!important;width:100%;align-items:center!important;text-align:center}
+.nb-column ul[aria-label]{justify-content:center}.nb-column ul[aria-label] li{background:#fff!important}
+.nb-works #works>div:last-child{display:flex;justify-content:center}
+.nb-works article,.nb-concept article{padding:clamp(26px,3vw,36px)!important}
+/* Service：3つとも同じ形（絵は左、文章は右） */
+.nb-service article{padding:clamp(28px,5vw,64px)!important}
+.nb-service article>div:nth-child(2)>div:first-child{flex:1 1 340px!important;max-width:none!important;aspect-ratio:16/10!important;background:#F3FAFC!important;border-radius:20px!important}
+.nb-service article:nth-of-type(1)>div:nth-child(2)>div:first-child{background:#fff!important}
+.nb-service article>div:nth-child(2)>div:first-child>img[src*="hero-br"]{object-fit:contain!important}
+.nb-service article>div:nth-child(2)>div:last-child{flex:1 1 360px!important;max-width:none!important}
+.nb-service article>div:first-child>span{color:#162B38!important;min-width:1.45em}
+/* Consult・Contact：絵は中央の帯から外さず右に。文章は中央の幅にそろえる */
+.nb-consult>div{overflow:visible!important;padding:0!important}
+.nb-consult>div>div:last-child,.nb-contact>div{align-items:center!important;text-align:center;padding-right:0!important}
+.nb-consult .nd-band-art,.nb-contact .nd-band-art,.nb-art{position:absolute!important;top:auto!important;transform:none!important;height:auto!important;width:clamp(180px,17vw,250px)!important}
+.nb-consult .nd-band-art,.nb-consult .nb-art{bottom:0!important}.nb-consult .nd-band-art{right:0!important}.nb-consult .nb-art--l{left:0}
+.nb-contact .nd-band-art,.nb-contact .nb-art{bottom:clamp(96px,13vw,184px)!important}.nb-contact .nd-band-art{right:max(24px,calc(50% - 540px))!important}.nb-contact .nb-art--l{left:max(48px,calc(50% - 500px));width:clamp(120px,11vw,160px)!important}
+.nb-consult>div>div:last-child>div,.nb-contact>div>div{justify-content:center}
+.nb-consult p,.nb-contact p{max-width:32em!important;text-wrap:pretty}
+/* News：1列の白いカードから、薄い地のカードへ */
+.nb-news #news{flex-direction:column!important;align-items:center;gap:32px!important}
+.nb-news #news>div{flex:none!important;width:100%;align-items:center!important}
+.nb-news ul{border:0!important;background:#EEF8FC;border-radius:var(--nb-r);padding:12px clamp(20px,4vw,48px)!important}
+.nb-news li:last-child{border-bottom:0!important}
+/* Download：3枚を同じ高さに */
+.nb-download>div{align-items:stretch}.nb-download [role="img"]{aspect-ratio:auto!important;min-height:300px!important;background:#fff!important}
+@media (max-width:1099px){.nb-consult .nd-band-art,.nb-contact .nd-band-art,.nb-art{display:none!important}}
+@media (max-width:767px){:root{--nb-r:20px}.nb-concept>div>div:first-child{display:flex!important;flex-direction:column}.nb-concept>div>div:first-child>div:first-child{display:flex!important;flex:none!important;width:100%}.nb-concept>div>div:first-child>[role="img"]{flex:none!important;max-width:420px!important;margin:0 auto}
+.nb-service article>div:nth-child(2)>div{flex:none!important;width:100%}}
+/* そろえの仕上げ */
+.nb-consult h2,.nb-contact h2{font-size:clamp(24px,3.2vw,38px)!important}
+.nb-download h2{text-align:left}
+.nb-consult .nb-en{width:min(100%,720px)}.nb-consult .nb-en__t{width:80%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170' preserveAspectRatio='none'%3E%3Cpath fill='%23ABE2FA' fill-opacity='.8' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E");background-size:100% 100%}
+.nb-download [role="img"]>img{width:74%!important}
+.nb-download [role="img"]>img:first-child{left:6%!important;top:9%!important}.nb-download [role="img"]>img:last-child{right:6%!important;bottom:9%!important}
+header nav a.nd-btn,footer a.nd-btn,.nd-hero .nd-btn,.rt-fcta__link{border-radius:999px!important}
+@media (max-width:359px){main .nb{padding-left:16px!important;padding-right:16px!important}}
+.nb-service .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF5500' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%23FFFFFF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF5500'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF5500'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%23fff' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")}
+.nb-consult .nb-en,.nb-news .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF8A00' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%2342C5EF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF8A00'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF8A00'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%2342C5EF' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")}
+.nb-consult .nb-en__t{width:60%}@media (max-width:767px){.nb-consult .nb-en__t{width:74%}}
+.nb-consult .nb-en__t{font-size:clamp(21px,2.6vw,34px)}
+/* パンフレット＋Download は1枚（2列ぶん）、Seminar は1列ぶん */
+.nb-download>div{grid-template-columns:minmax(0,2fr) minmax(0,1fr)!important}
+.nb-dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#fff;overflow:hidden}
+.nb-dl>div{border:0!important;border-radius:0!important;background:none!important}
+.nb-dl>[role="img"]{margin:clamp(20px,2.4vw,32px) 0 clamp(20px,2.4vw,32px) clamp(20px,2.4vw,32px);background:#EEF8FC!important;border-radius:20px!important}
+@media (max-width:959px){.nb-download>div{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:599px){.nb-dl{grid-template-columns:minmax(0,1fr)}.nb-dl>[role="img"]{margin:20px 20px 0;min-height:0!important;aspect-ratio:4/3!important}.nb-dl>[role="img"]>img{width:62%!important}}
+/* Heroのスクロール演出（top-b.js が nb-scene を付けたときだけ） */
+.nb-picos{display:none}
+.nb-scene{overflow:visible!important}
+.nb-scene .nb-stage{position:sticky;top:var(--nb-top,76px)}
+.nb-scene:after{content:"";display:block;height:var(--nb-run,0)}
+.nb-scene .nb-picos{display:block;position:absolute;inset:0;pointer-events:none}
+.nb-pico{position:absolute;width:6.6%;opacity:0;visibility:hidden;will-change:transform,opacity}
+.nb-pico img{display:block;width:100%;height:auto;animation:nb-bob 3.6s ease-in-out infinite alternate}
+.nb-pico:nth-child(even) img{animation-duration:4.4s;animation-delay:-1.7s}.nb-pico:nth-child(3n) img{animation-duration:5s;animation-delay:-3s}
+@keyframes nb-bob{from{transform:translateY(-7%) rotate(-4deg)}to{transform:translateY(7%) rotate(4deg)}}
+.nb-scene .nd-hero__copy,.nb-scene .nd-hero__lead,.nb-scene .nd-hero__cta{position:relative;z-index:2}
+@media (min-width:768px){.nb-scene .nd-hero__copy{position:absolute}}
+
+
+@media (max-width:767px){.nd-hero__art{position:relative}
+.nb-pico{width:12%}
+
+}
+@media (max-width:767px){.nb-scene .nd-hero__copy{left:auto;top:auto}}
+/* Heroの文字は既存の「ふわっと表示」から外す（スクロール演出と重なって遅れる・消えるのを防ぐ） */
+html.rt-motion .nb-scene .nd-hero__copy,html.rt-motion .nb-scene .nd-hero__lead{opacity:1!important;transition:none!important}
+html.rt-motion .nb-scene .nd-hero__lead{transform:none!important}
+
+/* Heroの絵（支給SVG）の位置 */
+@media (min-width:768px){.nb-stage .nd-hero__tl{left:.96%;top:1%;width:41%}.nb-stage .nd-hero__tr{left:60.29%;top:3%;width:38.2%}.nb-stage .nd-hero__bl{left:.48%;top:53.6%;width:39%}.nb-stage .nd-hero__br{left:56.5%;top:55.5%;width:43%}}

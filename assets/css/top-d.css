@@ -1,0 +1,125 @@
+/* TOP案D：9段構成。地色は水色・オレンジ・白（白グレー版は top-d_白グレー版.css に保存） */
+:root{--nx-gray:#EEF8FC;--nx-aqua:#D9F2FC}
+main .nb:is(.nx-concept,.nx-use,.nb-works,.nb-news,.nb-consult){background:var(--nb-aqua)!important}
+main .nb:is(.nx-business,.nb-service,.nb-download){background:var(--nb-orange)!important}
+main .nb:is(.nx-why,.nx-flow,.nb-column){background:#fff!important}
+/* 英字ラベルの飾り：地色ごと */
+main .nb:is(.nb-news,.nb-consult) .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF8A00' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%23FFFFFF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF8A00'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF8A00'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%23fff' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")}main .nb:is(.nb-news,.nb-consult) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170'%3E%3Cpath fill='%23fff' fill-opacity='.72' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")}
+main .nb.nx-business .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF5500' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%23FFFFFF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF5500'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF5500'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%23fff' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")}
+main .nb:is(.nx-why,.nx-flow,.nb-column) .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF8A00' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%2342C5EF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF8A00'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF8A00'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%2342C5EF' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")}main .nb:is(.nx-why,.nx-flow,.nb-column) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170'%3E%3Cpath fill='%23ABE2FA' fill-opacity='.8' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")}
+main .nb h2{font-size:clamp(26px,3.5vw,42px)!important;line-height:1.45!important}
+main .nb.nb-download h2{font-size:clamp(20px,2vw,24px)!important}
+main .nb[class*="nx-"]>div{margin:0 auto;display:flex;flex-direction:column;gap:clamp(32px,4.4vw,56px)}
+.nx-concept .nc-head,.nx-why .nc-head{gap:12px}
+.nb[class*="nx-"] h3{margin:0;color:#162B38;font-size:clamp(18px,1.8vw,21px);line-height:1.5;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+.nb[class*="nx-"] :is(li,article) p{margin:0;font-size:15px;line-height:1.8;text-wrap:pretty}
+/* ② データ → エージェントの図 */
+.nx-map{--v:clamp(180px,19vw,240px);position:relative;margin:0;padding:clamp(32px,4.4vw,60px) clamp(20px,3vw,44px);list-style:none;background:#fff;border-radius:var(--nb-r);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.nx-map li{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.nx-map h3{margin-top:14px!important;font-size:clamp(18px,2vw,24px)!important}
+.nx-vis{height:var(--v);width:100%;display:flex;align-items:center;justify-content:center}
+.nx-map li+li:before{content:"";position:absolute;top:calc(var(--v)/2 - 16px);left:calc(clamp(28px,4vw,56px)/-2 - 14px);width:28px;height:32px;background:#0A9CC9;clip-path:polygon(0 0,100% 50%,0 100%)}
+.nx-vis>svg{width:min(78%,170px);height:auto}
+.nx-agent{display:flex;align-items:center;justify-content:center;width:min(var(--v),100%);aspect-ratio:1;border-radius:50%;background:#E7F8FC;border:6px solid #42C5EF}
+.nx-agent img{width:62%;height:auto}
+.nx-chips{display:flex;flex-direction:column;gap:8px;width:min(100%,170px)}
+.nx-chips span{padding:7px 10px;background:#E7F8FC;color:#162B38;font-size:15px;font-weight:700;line-height:1.5}
+.nx-chips--doc span{border-radius:4px;border-left:5px solid #42C5EF}
+.nx-chips--doc span:nth-child(odd){margin-right:22px}.nx-chips--doc span:nth-child(even){margin-left:22px}
+.nx-chips--dept{gap:12px}.nx-chips--dept span{border-radius:999px;border:2px solid #42C5EF;padding:8px 10px}
+@media (prefers-reduced-motion:no-preference){.nx-map li+li:before{animation:nx-go 1.8s ease-in-out infinite}.nx-map li:nth-child(3):before{animation-delay:.25s!important}.nx-map li:nth-child(4):before{animation-delay:.5s!important}
+@keyframes nx-go{0%,60%,100%{translate:0 0}30%{translate:var(--gx,7px) var(--gy,0)}}}
+/* ③ 2つの事業 */
+.nx-biz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.nx-biz article{padding:clamp(24px,3.2vw,44px);display:flex;flex-direction:column;gap:clamp(18px,2.4vw,28px);background:#fff}
+.nx-biz__art{display:block;width:100%;height:clamp(170px,21vw,270px);object-fit:contain}
+.nx-biz article>div{display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex:1}
+.nx-biz h3{font-size:clamp(20px,2vw,24px)!important}
+.nx-biz article .nx-lead{font-size:clamp(16px,1.5vw,18px);font-weight:700;color:#162B38}
+.nx-biz .nc-btn{margin-top:auto}.nx-biz .nc-btn{translate:0 6px}
+/* ④ */
+.nx-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.nx-three article{background:var(--nx-gray);padding:clamp(26px,3vw,38px);display:flex;flex-direction:column;gap:14px}
+.nx-icon{width:64px;height:64px}
+main .nb.nx-why h2{font-size:clamp(27px,4.3vw,52px)!important}
+/* ⑤ */
+.nx-use article{background:#fff;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:20px}
+.nx-use .nc-tag{font-size:14px}
+.nx-mark{display:inline-block;background:#fff;padding:4px 18px;border:1.5px solid #0A7396;border-radius:999px;color:#0A7396;font-size:15px;font-weight:700}
+/* ⑥ */
+.nx-steps{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.nx-steps li{position:relative;display:flex;flex-direction:column;gap:16px}
+.nx-steps li>span{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#0A7396;color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:20px}
+.nx-steps li:not(:last-child):before{content:"";position:absolute;left:52px;right:-20px;top:25px;height:3px;background:#A9DDF0}
+.nx-steps li>div{display:flex;flex-direction:column;gap:8px}
+/* ⑦〜⑨ 既存セクションの地色 */
+.nb-column article{background:var(--nx-gray)!important}
+.nb-service article,.nb-dl,.nb-download>div>div{background:#fff!important}
+.nb-dl>div{background:none!important}.nb-service article>div:nth-child(2)>div:first-child,.nb-dl>[role="img"]{background:#EEF8FC!important}
+.nb-news ul{background:#fff!important}.nb-column ul[aria-label] li{background:var(--nx-gray)!important}
+.nb-consult .nc-btn{min-height:52px;font-size:16px}
+@media (max-width:959px){.nx-map{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-left:16px;padding-right:16px}.nx-map li+li:before{left:-20px;width:18px;height:22px}.nx-steps{grid-template-columns:minmax(0,1fr);gap:28px}.nx-steps li{flex-direction:row}.nx-steps li>span{flex:none}.nx-steps li:not(:last-child):before{left:24px;right:auto;top:52px;bottom:-28px;width:3px;height:auto}.nx-three{grid-template-columns:minmax(0,1fr)}.nx-three article{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:20px}.nx-three .nx-icon{grid-row:1/span 2}}
+@media (max-width:767px){.nx-map{--v:auto;grid-template-columns:minmax(0,1fr);gap:64px;padding:36px 20px}.nx-map li+li:before{left:calc(50% - 16px);top:-46px;width:32px;height:26px;clip-path:polygon(0 0,100% 0,50% 100%);--gx:0;--gy:6px}
+.nx-agent{width:190px}.nx-vis>svg{width:130px}.nx-chips{width:100%;max-width:300px;flex-flow:row wrap;justify-content:center}.nx-chips span{margin:0!important}
+.nx-biz{grid-template-columns:minmax(0,1fr)}}
+.nb-consult a[href^="tel:"]{flex-basis:100%;justify-content:center}
+@media (min-width:1100px){.nb-consult .nd-band-art{right:-20px!important;width:210px!important}.nb-consult .nb-art--l{left:-20px!important;width:210px!important}}
+@media (min-width:768px) and (max-width:959px){.nx-map{--v:230px;padding-top:36px;padding-bottom:36px}.nx-agent{width:86%}.nx-chips--doc span:nth-child(odd){margin-right:10px}.nx-chips--doc span:nth-child(even){margin-left:10px}}
+main .nb:is(.nx-business,.nx-why) .nb-en__t{font-size:clamp(22px,3vw,38px)}
+main .nb:before{bottom:calc(100% - 3px)}
+main .nb.nb-consult .nb-en__t{font-size:clamp(19px,2.2vw,29px)}
+/* Hero：下のセクションと同じ横幅1100px */
+:root{--nb-w:1100px}
+@media (min-width:1000px){
+.nb-stage .nd-hero__art{--h:clamp(450px,calc(100svh - 306px),600px);--cw:min(45%,500px);max-width:1100px;height:var(--h);aspect-ratio:auto}
+.nb-stage .nd-hero__art>img{width:auto}
+.nb-stage .nd-hero__tl{left:0;top:0;height:49%}.nb-stage .nd-hero__tr{left:auto;right:0;top:0;height:49%}
+.nb-stage .nd-hero__bl{left:0;top:auto;bottom:0;height:46.5%}.nb-stage .nd-hero__br{left:auto;right:0;top:auto;bottom:0;height:42.5%}
+.nb-stage .nd-hero__copy{width:var(--cw);left:27.5%;top:calc(50% - 107px)}
+}
+/* ② 文章：読ませて、図につなぐ */
+.nx-story{display:flex;flex-direction:column;align-items:center;gap:clamp(24px,2.6vw,34px);text-align:center;color:#162B38}
+.nx-story p{margin:0;font-size:clamp(16px,1.45vw,19px);line-height:2.1;font-weight:500}
+.nx-story .nx-voice{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 28px;margin-bottom:6px}
+.nx-voice span{position:relative;padding:12px 24px;background:#fff;border-radius:18px;font-weight:700;line-height:1.7;text-wrap:balance;word-break:auto-phrase}
+.nx-voice span:after{content:"";position:absolute;left:36px;top:calc(100% - 1px);border:11px solid transparent;border-top-color:#fff;border-bottom:0;border-left:0}
+.nx-voice span+span{top:18px}.nx-voice span+span:after{left:auto;right:36px;border-left:11px solid transparent;border-right:0}
+.nx-voice{padding-bottom:18px}
+.nx-story .nx-story__end{font-size:clamp(20px,2.3vw,28px);font-weight:700;line-height:1.7}
+@media (max-width:767px){.nx-story p{line-height:1.95}.nx-voice span{align-self:flex-start}.nx-story .nx-voice{flex-direction:column;align-items:stretch;width:100%;gap:22px}.nx-voice span:first-child{margin-right:28px}.nx-voice span+span{margin-left:28px;top:0}}
+/* 事業カードの絵：社員のとなりでピコが働く */
+.nx-biz__agent{position:relative;display:flex!important;align-items:flex-end;justify-content:flex-start}
+.nx-biz__agent>img:first-child{height:88%;width:auto;max-width:74%;object-fit:contain;object-position:left bottom}
+.nx-biz__pico{position:absolute;right:3%;bottom:0;height:56%;width:auto}
+.nx-biz__agent>span{position:absolute;right:0;top:0;padding:10px 16px;border-radius:14px;background:#0A7396;color:#fff;font-size:14px;font-weight:700;line-height:1.5}
+.nx-biz__agent>span:after{content:"";position:absolute;right:26%;top:calc(100% - 1px);border:9px solid transparent;border-top-color:#0A7396;border-bottom:0}
+/* サービスの選び方 */
+.nx-pick{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.nx-pick li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:20px 16px;border:2px solid #fff;border-radius:20px;text-align:center;color:#162B38}
+.nx-pick b{font-size:16px}.nx-pick span{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(22px,2.6vw,30px);line-height:1.4}.nx-pick small{font-size:14px}
+@media (max-width:599px){.nx-pick{grid-template-columns:minmax(0,1fr);gap:12px}}
+@media (min-width:1000px){.nb-stage .nb-pico{width:6.4%}}
+.nx-biz article>.nx-biz__art{flex:none!important}
+.nx-biz article>.nx-biz__agent{flex-direction:row!important;gap:0!important}
+main .nb .nb-en__t{background-position:calc(50% - min(10px,1.8vw)) center!important}
+.nb-service>div>div:first-child p{text-wrap:balance}
+@media (min-width:960px){.nx-map{padding-left:32px;padding-right:32px;gap:44px}.nx-map li+li:before{left:-36px}.nx-map h3{font-size:20px!important;white-space:nowrap}}
+.nx-concept .nx-map li p{text-wrap:balance;word-break:auto-phrase}
+/* コラム：白いカードを影で浮かせる */
+.nb.nb-column .rt-col-grid>*{background:#fff!important;box-shadow:0 10px 30px rgba(22,43,56,.14),0 2px 6px rgba(22,43,56,.08)!important}
+/* 見出しの大きさをそろえる */
+main .nb.nx-why h2{font-size:clamp(26px,3.5vw,42px)!important}
+main .nb h2~p{text-wrap:balance!important}
+.nx-use .nc-note{text-align:center;text-wrap:balance}
+/* サービス：2つを横並びに */
+.nx-for{order:-1;margin:0;display:flex;flex-direction:column;gap:2px;color:#162B38}
+.nx-for b{font-size:clamp(17px,1.7vw,20px);line-height:1.5}.nx-for span{font-size:14px}
+.nb-service article>div:nth-of-type(1)>span,.nb-service article>div:nth-of-type(1)>div>span{display:none!important}
+@media (min-width:900px){
+.nb-service>div{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px!important;align-items:start}
+.nb-service>div>:not(article){grid-column:1/-1}
+.nb-service article{padding:36px!important}
+.nb-service article>div:nth-of-type(2){flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;display:flex!important;gap:22px!important}
+.nb-service article>div:nth-of-type(2)>div{flex:none!important;width:100%!important;max-width:none!important}
+}
+@media (min-width:900px){.nb-service article{display:grid!important;grid-template-rows:subgrid;grid-row:span 5;row-gap:20px!important}.nb-service article>div[id]{grid-row:5}.nb-service article>div:nth-of-type(2)>div:last-child{display:flex;flex-direction:column;flex:1!important}.nb-service article>div:nth-of-type(2)>div:last-child>div:last-child{margin-top:auto!important}}
