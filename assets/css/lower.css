@@ -1,0 +1,50 @@
+/* 下層の全ページ共通：つり看板の見出し＋青い強調＋白と薄いブルーの交互。全ページ_つり看板/make.py が使う */
+:root{--lw:1100px;--lr:24px;--tint:#EFF6FA;--line:#DCE7ED}
+.nq-en{position:relative;display:inline-flex;align-items:center;justify-content:center;margin:20px auto 22px;padding:10px 36px;border-radius:8px;color:#162B38;font:800 clamp(17px,1.6vw,21px)/1.2 Montserrat,sans-serif;letter-spacing:.03em;white-space:nowrap;background:radial-gradient(circle at 16px 11px,#fff 3.5px,transparent 4px),radial-gradient(circle at calc(100% - 16px) 11px,#fff 3.5px,transparent 4px),#FF8A00}
+.nq-en:before{content:"";position:absolute;left:15px;right:15px;bottom:calc(100% - 10px);height:clamp(92px,8vw + 32px,132px);border:solid #162B38;border-width:0 2px;opacity:.75;pointer-events:none}
+.nq-saas .nq-en:before{border-color:#fff}
+.nq-k{font-style:normal;font-weight:800;font-size:1.22em;letter-spacing:.02em;color:#0A7396}.nq-saas .nq-k{color:#7FD8F5}
+body>div>footer{position:relative}body>div>footer:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:clamp(36px,6.2vw,90px);background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 20c150-26 330-14 520 20s420 44 610 8 260-34 310-24v66H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 20c150-26 330-14 520 20s420 44 610 8 260-34 310-24v66H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+body>div>footer:before{height:clamp(18px,2.8vw,40px)!important}
+/* ボタンは丸く */
+.nd-btn,.rt-fcta__link{border-radius:999px!important}
+/* 冒頭 */
+main .pg-hero{background-color:var(--tint)!important;background-image:linear-gradient(rgba(66,150,190,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(66,150,190,.09) 1px,transparent 1px)!important;background-size:32px 32px!important;background-position:center top!important;padding-bottom:clamp(64px,8vw,112px)!important}
+main .pg-hero>div:not(.rt-hd){max-width:var(--lw)!important}
+/* 面：白と薄いブルー、切り替わりは波 */
+main .pg-sec{position:relative;padding-top:clamp(39px,7vw,90px)!important;padding-bottom:clamp(72px,8.6vw,120px)!important}
+main .pg-sec:not(:has(.nq-en)){padding-top:clamp(40px,5vw,64px)!important}
+main .pg-w{background:#fff!important}
+main .pg-t{background-color:var(--tint)!important;background-image:linear-gradient(rgba(66,150,190,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(66,150,190,.09) 1px,transparent 1px)!important;background-size:32px 32px!important;background-position:center top!important}
+main .pg-sec:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 3px);height:clamp(18px,2.8vw,40px);background:inherit;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+main .pg-sec>div{max-width:var(--lw)!important;position:relative}
+/* 見出し */
+.pg-head{flex:1 1 100%;width:100%;align-self:center;display:flex;flex-direction:column;align-items:center;text-align:center;box-sizing:border-box}
+.pg-head h2{margin:0!important;font-size:clamp(22px,2.7vw,35px)!important;line-height:1.55!important;text-wrap:balance;word-break:auto-phrase}
+.pg-head p{margin:clamp(16px,1.6vw,22px) 0 0!important;max-width:46em!important;text-align:center;text-wrap:pretty}
+.pg-stack{flex-wrap:wrap!important}.pg-full{flex:1 1 100%!important;max-width:none!important}
+.pg-stack>:not(.pg-full):not(img){flex:1 1 100%!important;max-width:920px!important;margin-inline:auto!important;box-sizing:border-box}
+.pg-box>.pg-head+ol:last-child,.pg-box>.pg-head+ul:last-child,.pg-box>.pg-head+ol:has(+.pg-more),.pg-box>.pg-head+dl{flex:1 1 100%!important}
+.pg-more{flex:1 1 100%;width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.pg-more a{margin:0!important}
+/* カード */
+main :is(article,li,a,div,details)[style*="border-radius:10px"]:not(.rt-prose *):not([data-rt-img]){border-radius:var(--lr)!important}
+main [data-rt-img][style*="border-radius:10px"]:not(.rt-prose *){border-radius:var(--lr)!important}
+main .pg-sec :is(article,li,a)[style*="border-radius:10px"][style*="background:#FFF"]:not(.rt-prose *){border-color:var(--line)!important;box-shadow:0 8px 28px rgba(22,43,56,.07)!important}
+main .pg-t :is(article,li,a,div)[style*="background:#F6F8F9"][style*="border-radius:10px"]:not(.rt-prose *):not(.nd-btn){background:#fff!important;box-shadow:0 8px 28px rgba(22,43,56,.07)!important}
+main .pg-w :is(article,li,a,div)[style*="background:#F6F8F9"][style*="border-radius:10px"]:not(.rt-prose *){background:var(--tint)!important}
+main .rt-col-grid>a{border-radius:var(--lr)!important;border-color:var(--line)!important;box-shadow:0 8px 28px rgba(22,43,56,.07)!important;overflow:hidden}
+/* いちばん下の相談のご案内：中央ぞろえ＋工事現場のシルエット */
+main .pg-cta{--sky:clamp(130px,17vw,250px);padding-bottom:calc(var(--sky) + clamp(28px,4vw,56px))!important}
+main .pg-cta:after{content:"";position:absolute;left:0;right:0;bottom:clamp(20px,2.8vw,42px);height:var(--sky);background:url(/rigtec-design-sample/assets/brand/site/skyline.svg) center bottom/auto 100% repeat-x;pointer-events:none}
+main .pg-cta>div{z-index:1;overflow:visible!important}
+main .pg-cta>div>img{display:none!important}
+main .pg-cta>div>div{flex:1 1 100%!important;padding-right:0!important;align-items:center!important;text-align:center}
+main .pg-cta>div>div>div:not(.pg-head){justify-content:center!important}
+main .pg-cta p{max-width:40em!important;text-wrap:balance}
+@media (max-width:767px){:root{--lr:18px}main .pg-hero{padding-bottom:56px!important}}
+.pg-box>.pg-head+a:last-child{margin-inline:auto!important}
+/* ボタンだけの段は真ん中に */
+main .pg-sec div:has(>.nd-btn):not(:has(>:not(.nd-btn))):not(article *):not(.pg-pic *){justify-content:center}
+main .pg-sec>div>p:last-child:not(.pg-cta p){align-self:center;text-align:center;width:100%;max-width:none!important}
+main .pg-hero h1{word-break:auto-phrase;text-wrap:balance}
