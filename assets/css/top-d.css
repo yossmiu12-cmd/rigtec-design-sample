@@ -1,4 +1,4 @@
-/* TOP案D：9段構成。地色は水色・オレンジ・白（白グレー版は top-d_白グレー版.css に保存） */
+/* TOP案D：9段構成。地色は白と薄いブルーの交互（末尾の「落ち着いた配色」）。前の配色は top-d_水色オレンジ版.css、top-d_白グレー版.css */
 :root{--nx-gray:#EEF8FC;--nx-aqua:#D9F2FC}
 main .nb:is(.nx-concept,.nx-use,.nb-works,.nb-news,.nb-consult){background:var(--nb-aqua)!important}
 main .nb:is(.nx-business,.nb-service,.nb-download){background:var(--nb-orange)!important}
@@ -123,3 +123,20 @@ main .nb h2~p{text-wrap:balance!important}
 .nb-service article>div:nth-of-type(2)>div{flex:none!important;width:100%!important;max-width:none!important}
 }
 @media (min-width:900px){.nb-service article{display:grid!important;grid-template-rows:subgrid;grid-row:span 5;row-gap:20px!important}.nb-service article>div[id]{grid-row:5}.nb-service article>div:nth-of-type(2)>div:last-child{display:flex;flex-direction:column;flex:1!important}.nb-service article>div:nth-of-type(2)>div:last-child>div:last-child{margin-top:auto!important}}
+
+/* ===== 落ち着いた配色：白と薄いブルーを交互に（元の色は top-d_水色オレンジ版.css） ===== */
+:root{--nx-tint:#EFF6FA;--nx-line:#DCE7ED}
+main .nb:is(.nx-concept,.nx-why,.nb-service,.nb-column,.nb-news,.nb-consult){background:var(--nx-tint)!important}
+main .nb:is(.nx-business,.nx-use,.nb-works,.nb-download){background:#fff!important}
+/* 切り替わりの波は浅く */
+main .nb:before,body>div>footer:before{height:clamp(18px,2.8vw,40px)!important}
+/* 見出しの飾り：図形は残し、白でも薄いブルーでも見える色にそろえる */
+main .nb .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF8A00' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%2342C5EF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF8A00'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF8A00'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%2342C5EF' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")!important}
+main .nb:is(.nx-concept,.nx-why,.nb-service,.nb-column,.nb-news,.nb-consult) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")!important}
+main .nb:is(.nx-business,.nx-use,.nb-works,.nb-download) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170' preserveAspectRatio='none'%3E%3Cpath fill='%23E4F1F7' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")!important}
+/* 白いセクションのカードは、細い線と薄い影で見分ける */
+main .nx-three article{background:#fff}
+main .nb:is(.nx-business,.nx-use,.nb-works) article,main .nb-download .nb-dl,main .nb-download>div>div:not(.nb-dl){background:#fff!important;border:1px solid var(--nx-line)!important;box-shadow:0 8px 24px rgba(22,43,56,.07)!important}
+/* 同じ地色が続くコラムとお知らせは、間を詰める */
+main .nb.nb-news{padding-top:0!important}main .nb.nb-news:before{display:none}
+main .nb.nb-column ul[aria-label] li{background:#fff!important}
