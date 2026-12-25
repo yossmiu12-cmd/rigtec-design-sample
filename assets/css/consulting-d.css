@@ -114,8 +114,8 @@ main .nb.nq-saas h2{color:#fff;font-size:clamp(27px,4vw,48px)!important}
 main .nb[class*="nq-"] .nc-note{align-self:center;margin-inline:auto;text-align:center;text-wrap:balance}
 @media (max-width:767px){.nq-table{background:none;border-radius:0}.nq-table caption{background:none}.nq-table tbody{background:#fff;border-radius:var(--nb-r);overflow:hidden}}
 /* タイトルまわりの余白：丸 → 見出し → 文章 → 中身 */
-main .nb:is([class*="nq-"],.nb-consult) .nc-head{gap:0}
-main .nb:is([class*="nq-"],.nb-consult) .nc-head h2+p{margin-top:clamp(18px,1.8vw,24px)}
+main .nb:is([class*="nq-"]) .nc-head{gap:0}
+main .nb:is([class*="nq-"]) .nc-head h2+p{margin-top:clamp(18px,1.8vw,24px)}
 main .nb[class*="nq-"]>div{gap:clamp(40px,4.4vw,60px)}
 main .nq-agent .nx-story{gap:clamp(22px,2vw,28px)}
 .nq-say{gap:clamp(24px,2.4vw,32px)}
@@ -123,7 +123,7 @@ main .nq-agent .nx-story{gap:clamp(22px,2vw,28px)}
 main .nb[class*="nq-"] .nc-head h2+p{text-wrap:balance;word-break:auto-phrase}
 main .nq-agent .nx-story .nx-story__end,.nq-say .nq-say__big{font-size:clamp(18px,1.75vw,22px)}
 main .nb .nc-head{position:relative;align-self:center;margin-inline:auto}
-main .nb:is([class*="nq-"],.nb-consult) h2{font-size:clamp(22px,2.7vw,35px)!important;line-height:1.55!important}
+main .nb:is([class*="nq-"]) h2{font-size:clamp(22px,2.7vw,35px)!important;line-height:1.55!important}
 main .nb.nq-saas h2{font-size:clamp(21px,3vw,39px)!important}
 @media (max-width:599px){main .nb.nq-saas h2{font-size:min(5.6vw,24px)!important;letter-spacing:0!important}}
 .nq-build{height:clamp(200px,23vw,296px)!important}

@@ -16,7 +16,7 @@ main .pg-sec{position:relative;padding-top:clamp(39px,7vw,90px)!important;paddin
 main .pg-sec:not(:has(.nq-en)){padding-top:clamp(40px,5vw,64px)!important}
 main .pg-w{background:#fff!important}
 main .pg-t{background-color:var(--tint)!important;background-image:linear-gradient(rgba(66,150,190,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(66,150,190,.09) 1px,transparent 1px)!important;background-size:32px 32px!important;background-position:center top!important}
-main .pg-sec:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 3px);height:clamp(18px,2.8vw,40px);background:inherit;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+main .pg-sec:before,.pg-gap:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 3px);height:clamp(18px,2.8vw,40px);background:inherit;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52C190 8 372 2 590 34s392 58 560 34S1370 10 1440 22v68H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 main .pg-sec>div{max-width:var(--lw)!important;position:relative}
 /* 見出し */
 .pg-head{flex:1 1 100%;width:100%;align-self:center;display:flex;flex-direction:column;align-items:center;text-align:center;box-sizing:border-box}
@@ -34,17 +34,10 @@ main .pg-sec :is(article,li,a)[style*="border-radius:10px"][style*="background:#
 main .pg-t :is(article,li,a,div)[style*="background:#F6F8F9"][style*="border-radius:10px"]:not(.rt-prose *):not(.nd-btn){background:#fff!important;box-shadow:0 8px 28px rgba(22,43,56,.07)!important}
 main .pg-w :is(article,li,a,div)[style*="background:#F6F8F9"][style*="border-radius:10px"]:not(.rt-prose *){background:var(--tint)!important}
 main .rt-col-grid>a{border-radius:var(--lr)!important;border-color:var(--line)!important;box-shadow:0 8px 28px rgba(22,43,56,.07)!important;overflow:hidden}
-/* いちばん下の相談のご案内：中央ぞろえ＋工事現場のシルエット */
-main .pg-cta{--sky:clamp(130px,17vw,250px);padding-bottom:calc(var(--sky) + clamp(28px,4vw,56px))!important}
-main .pg-cta:after{content:"";position:absolute;left:0;right:0;bottom:clamp(20px,2.8vw,42px);height:var(--sky);background:url(/rigtec-design-sample/assets/brand/site/skyline.svg) center bottom/auto 100% repeat-x;pointer-events:none}
-main .pg-cta>div{z-index:1;overflow:visible!important}
-main .pg-cta>div>img{display:none!important}
-main .pg-cta>div>div{flex:1 1 100%!important;padding-right:0!important;align-items:center!important;text-align:center}
-main .pg-cta>div>div>div:not(.pg-head){justify-content:center!important}
-main .pg-cta p{max-width:40em!important;text-wrap:balance}
 @media (max-width:767px){:root{--lr:18px}main .pg-hero{padding-bottom:56px!important}}
 .pg-box>.pg-head+a:last-child{margin-inline:auto!important}
 /* ボタンだけの段は真ん中に */
 main .pg-sec div:has(>.nd-btn):not(:has(>:not(.nd-btn))):not(article *):not(.pg-pic *){justify-content:center}
-main .pg-sec>div>p:last-child:not(.pg-cta p){align-self:center;text-align:center;width:100%;max-width:none!important}
+main .pg-sec>div>p:last-child{align-self:center;text-align:center;width:100%;max-width:none!important}
 main .pg-hero h1{word-break:auto-phrase;text-wrap:balance}
+.pg-gap{position:relative;height:clamp(28px,4vw,56px);background:#fff}
