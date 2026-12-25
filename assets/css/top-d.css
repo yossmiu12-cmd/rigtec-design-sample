@@ -132,11 +132,76 @@ main .nb:is(.nx-business,.nx-use,.nb-works,.nb-download){background:#fff!importa
 main .nb:before,body>div>footer:before{height:clamp(18px,2.8vw,40px)!important}
 /* 見出しの飾り：図形は残し、白でも薄いブルーでも見える色にそろえる */
 main .nb .nb-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 170'%3E%3Ccircle cx='38' cy='46' r='11' fill='none' stroke='%23FF8A00' stroke-width='5'/%3E%3Crect x='66' y='112' width='13' height='13' rx='2' fill='%2342C5EF' transform='rotate(18 72 118)'/%3E%3Cpath d='M14 104l17-5-6 17z' fill='%23FF8A00'/%3E%3Ccircle cx='520' cy='38' r='7' fill='%23FF8A00'/%3E%3Cpath d='M494 118q8-14 16 0t16 0 16 0' fill='none' stroke='%23FF5500' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='478' y='58' width='11' height='11' rx='2' fill='%2342C5EF' transform='rotate(-20 483 63)'/%3E%3C/svg%3E")!important}
-main .nb:is(.nx-concept,.nx-why,.nb-service,.nb-column,.nb-news,.nb-consult) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")!important}
-main .nb:is(.nx-business,.nx-use,.nb-works,.nb-download) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170' preserveAspectRatio='none'%3E%3Cpath fill='%23E4F1F7' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")!important}
+main .nb:is(.nx-concept,.nx-why,.nb-service,.nb-column,.nb-news,.nb-consult) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170'%3E%3Cpath fill='%23fff' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")!important}
+main .nb:is(.nx-business,.nx-use,.nb-works,.nb-download) .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170'%3E%3Cpath fill='%23E4F1F7' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")!important}
+main .nb.nb-consult .nb-en__t{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 170' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='M52 60C78 8 168 26 218 18s118-14 146 30-6 92-62 98-84-8-138 6S28 128 52 60z'/%3E%3C/svg%3E")!important}
 /* 白いセクションのカードは、細い線と薄い影で見分ける */
 main .nx-three article{background:#fff}
 main .nb:is(.nx-business,.nx-use,.nb-works) article,main .nb-download .nb-dl,main .nb-download>div>div:not(.nb-dl){background:#fff!important;border:1px solid var(--nx-line)!important;box-shadow:0 8px 24px rgba(22,43,56,.07)!important}
 /* 同じ地色が続くコラムとお知らせは、間を詰める */
 main .nb.nb-news{padding-top:0!important}main .nb.nb-news:before{display:none}
 main .nb.nb-column ul[aria-label] li{background:#fff!important}
+/* 事業カードの詳しい説明 */
+.nx-biz h4{margin:10px 0 0;color:#0A7396;font-size:15px;line-height:1.5;font-weight:700}
+.nx-do{margin:0;padding:0;list-style:none;counter-reset:d;width:100%;display:flex;flex-direction:column}
+.nx-do li{counter-increment:d;display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:14px;padding:14px 0;border-top:1px solid var(--nx-line)}
+.nx-do li:last-child{border-bottom:1px solid var(--nx-line)}
+.nx-do li:before{content:counter(d);grid-row:1/3;width:34px;height:34px;border-radius:50%;background:var(--nx-tint);color:#0A7396;font:800 16px/34px Montserrat,sans-serif;text-align:center}
+.nx-do b{font-size:16px;line-height:1.6;color:#162B38}.nx-do span{font-size:15px;line-height:1.75;color:#50636F;text-wrap:pretty}
+.nx-who{margin:0 0 14px;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.nx-who li{position:relative;padding-left:20px;font-size:15px;line-height:1.7;color:#162B38}
+.nx-who li:before{content:"";position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:50%;background:#FF8A00}
+.nx-biz__both{margin:0!important;text-align:center;font-size:16px;line-height:1.9;color:#162B38;font-weight:700}
+/* 2つの事業は上下に1枚ずつ。PCとタブレットは左に絵と説明、右にお手伝いすること */
+.nx-biz{grid-template-columns:minmax(0,1fr)!important;gap:28px}
+.nx-biz article>div{flex:none}
+@media (min-width:768px){
+.nx-biz article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-rows:auto 1fr;gap:22px clamp(28px,4.4vw,60px);padding:clamp(28px,3.6vw,48px)}
+.nx-biz article>.nx-biz__art{grid-area:1/1}.nx-biz article>.nx-biz__main{grid-area:2/1}.nx-biz article>.nx-biz__more{grid-area:1/2/3/3}
+.nx-biz__more h4:first-child{margin-top:0}
+.nx-biz h3{font-size:clamp(22px,2.3vw,28px)!important}
+}
+
+/* Use Case：4枚それぞれ違う形で、不規則に置く（四角いカードは top-d_UseCase四角版.css） */
+main .nb.nx-use article{background:none center/100% 100% no-repeat!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;align-items:center;text-align:center;gap:14px;padding:clamp(40px,4.6vw,64px) clamp(34px,5vw,72px) clamp(48px,5vw,70px)}
+.nx-use article>div{align-items:center;max-width:23em}
+.nx-use article .nc-tag{align-self:center!important;background:#fff;padding:3px 16px;border-radius:999px}
+.nx-use article h3,.nx-use article p{text-wrap:balance!important;word-break:auto-phrase}
+main .nb.nx-use article:nth-child(1){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 480' preserveAspectRatio='none'%3E%3Cpath fill='%23E6F2F8' d='M70 60C170-10 330 30 430 22 540 14 610 90 592 210 576 320 600 400 500 452 390 500 270 446 170 462 60 478-6 400 8 290 20 200-6 118 70 60z'/%3E%3C/svg%3E")!important}
+main .nb.nx-use article:nth-child(2){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 480' preserveAspectRatio='none'%3E%3Cpath fill='%23FDF2E4' transform='translate(600 0) scale(-1 1)' d='M70 60C170-10 330 30 430 22 540 14 610 90 592 210 576 320 600 400 500 452 390 500 270 446 170 462 60 478-6 400 8 290 20 200-6 118 70 60z'/%3E%3C/svg%3E")!important}
+main .nb.nx-use article:nth-child(3){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 480' preserveAspectRatio='none'%3E%3Cpath fill='%23EEF2F4' transform='translate(0 480) scale(1 -1)' d='M70 60C170-10 330 30 430 22 540 14 610 90 592 210 576 320 600 400 500 452 390 500 270 446 170 462 60 478-6 400 8 290 20 200-6 118 70 60z'/%3E%3C/svg%3E")!important}
+main .nb.nx-use article:nth-child(4){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 480' preserveAspectRatio='none'%3E%3Cpath fill='%23E3F4F3' transform='translate(600 480) scale(-1 -1)' d='M70 60C170-10 330 30 430 22 540 14 610 90 592 210 576 320 600 400 500 452 390 500 270 446 170 462 60 478-6 400 8 290 20 200-6 118 70 60z'/%3E%3C/svg%3E")!important}
+/* 絵の下・文字の幅をそろえ、4枚の中の余白を同じにする */
+.nx-use .nc-scene{object-position:center bottom}.nx-use article p{max-width:18em}
+/* 1つの形を上下左右に反転して使い、大きさも4枚とも同じ。右の列を下げて互い違いにする */
+@media (min-width:768px){
+.nx-use .nc-grid{--drop:clamp(48px,5.6vw,80px);grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:clamp(24px,3vw,40px);max-width:1000px;margin-inline:auto;padding:24px 0 var(--drop)}
+.nx-use article{position:relative}.nx-use article:nth-child(even){top:var(--drop)}
+.nx-use .nc-scene{height:clamp(150px,18vw,240px);margin-top:-24px}
+}
+@media (max-width:767px){
+.nx-use .nc-grid{gap:44px;padding-top:16px;grid-auto-rows:1fr}
+.nx-use article:nth-child(odd){margin-right:22px}.nx-use article:nth-child(even){margin-left:22px}
+.nx-use .nc-scene{height:180px;margin-top:-58px}
+}
+
+/* ===== 建設業らしさ：アイテムは make_items.py で描いた 建設アイテム/*.svg ===== */
+/* 薄いブルーの面に、図面の方眼 */
+main .nb:is(.nx-concept,.nx-why,.nb-service,.nb-column,.nb-news,.nb-consult){background-image:linear-gradient(rgba(66,150,190,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(66,150,190,.09) 1px,transparent 1px)!important;background-size:32px 32px!important;background-position:center top!important}
+/* 面の下に、街と工事現場のシルエット */
+main .nb:is(.nx-why,.nb-service,.nb-consult){--sky:clamp(150px,20vw,300px);position:relative;padding-bottom:calc(var(--sky) + clamp(28px,4vw,56px))!important}
+main .nb:is(.nx-why,.nb-service,.nb-consult):after{content:"";position:absolute;left:0;right:0;bottom:clamp(3px,.45vw,7px);height:var(--sky);background:url(/rigtec-design-sample/assets/brand/site/skyline.svg) center bottom/auto 100% repeat-x;pointer-events:none}
+main .nb.nb-service:after{background-image:url(/rigtec-design-sample/assets/brand/site/skyline-soil.svg)}
+main .nb:is(.nx-why,.nb-service,.nb-consult)>div{position:relative;z-index:1}
+/* 事業カードの上に、安全帯の斜めしま */
+.nx-biz article{position:relative;overflow:hidden}
+.nx-biz article:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(-45deg,#FF8A00 0 14px,#fff 14px 28px)}
+.nx-biz article:nth-child(2):before{background:repeating-linear-gradient(-45deg,#42C5EF 0 14px,#fff 14px 28px)}
+/* 見出しの丸の右上に、建設のアイテムを1個だけちょこんと */
+/* 位置と大きさは、実際に描かれる丸（400×170の比）を基準にする。--ix/--iyは丸の中心からの割合、--isは大きさ、--irはかたむき */
+main .nb .nb-en__t{position:relative;container-type:size;--bw:min(100cqw,235.3cqh);--bh:min(100cqh,42.5cqw)}
+main .nb.nb-consult .nb-en__t{--bw:100cqw;--bh:100cqh}
+main .nb .nb-en__t:after{content:"";position:absolute;left:calc(50cqw - min(10px,1.8vw) + var(--ix,.354)*var(--bw));top:calc(50cqh + var(--iy,-.397)*var(--bh));width:calc(var(--iw,.165)*var(--is,1)*var(--bw));height:calc(.34*var(--is,1)*var(--bh));background:var(--it) center bottom/contain no-repeat;transform:translate(-50%,-50%) rotate(var(--ir,19deg));pointer-events:none}
+.nx-concept{--it:url(/rigtec-design-sample/assets/brand/site/plan.svg)}.nx-business{--it:url(/rigtec-design-sample/assets/brand/site/helmet.svg)}.nx-why{--it:url(/rigtec-design-sample/assets/brand/site/level.svg)}.nx-use{--it:url(/rigtec-design-sample/assets/brand/site/digger.svg)}.nb-service{--it:url(/rigtec-design-sample/assets/brand/site/dump.svg)}.nb-works{--it:url(/rigtec-design-sample/assets/brand/site/frame.svg)}.nb-column{--it:url(/rigtec-design-sample/assets/brand/site/tape.svg)}.nb-news{--it:url(/rigtec-design-sample/assets/brand/site/cone.svg)}.nb-consult{--it:url(/rigtec-design-sample/assets/brand/site/hook.svg)}
+main .nb:is(.nx-use,.nb-service,.nx-why){--iw:.215}
+@media (min-width:768px) and (max-width:1299px){main .nb.nb-consult .nb-en__t{width:calc(clamp(112px,13vw,170px)*2.6)!important}}
